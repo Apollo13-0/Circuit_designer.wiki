@@ -5,7 +5,7 @@ Yo por mi parte aprendí acerca de la consideración de los otros compañeros, y
 
 # Lecciones Aprendidas por Jose Ignacio Calderón Díaz
 
-En este proyecto las lecciones aprendidas son distribuir mejor el tiempo en los cursos, ya que al descuidar algún curso puede tener consecuencias. Además, al trabajar bajo presión puede que el resultado no sea el mejor pero se puede obtener un resultado básico. El proyecto me enseño a que necesito una mejor organización en todos los cursos para no tener sopresas. 
+En este proyecto las lecciones aprendidas son distribuir mejor el tiempo en los cursos, ya que al descuidar algún curso puede tener consecuencias. Además, al trabajar bajo presión puede que el resultado no sea el mejor pero se puede obtener un resultado básico. El proyecto me enseño a que necesito una mejor organización en todos los cursos para no tener sorpresas. 
 
 # Lecciones Aprendidas por Mauro Andrés Navarro Obando
 
