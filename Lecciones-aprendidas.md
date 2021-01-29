@@ -1,6 +1,6 @@
 # Lecciones Aprendidas por Carlos Andrés Mata Calderón
 
-En este proyecto lo que aprendi fue el trabajar contra reloj, debido nos centramos en sacar otros cursos se descuido este proyecto por lo cual que se tuvo que correr con el poder entregarlo. Debido al poco tiempo que contabamos nos distribuimos el proyecto entre nosotros, con el fin de realizar la entrega.
+En este proyecto lo que aprendi fue el trabajar contra reloj, debido nos centramos en sacar otros cursos se descuido este proyecto por lo cual que se tuvo que correr para poder entregarlo. Debido al poco tiempo que contabamos nos distribuimos el proyecto entre nosotros, con el fin de realizar la entrega.
 
 # Lecciones Aprendidas por Jose Ignacio Calderón Díaz
 
