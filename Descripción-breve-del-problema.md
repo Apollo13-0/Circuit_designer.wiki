@@ -1,38 +1,15 @@
 # ¿De qué trata?
 
-Circuit designer es un simulador de circuitos resistivos donde se puede simular y obtener los valores de voltaje y corrente...
-Build a Tree es juego de retos, basado en Super Smash Bros, pero a diferencia de Smash este juego no es juego de peleas si no juego de retos  o "challenge", gana el jugador quede en pie o tenga más puntos gana el juego. 
-
+Circuit designer es un diseñador de circuitos resistivos donde es posible colocar fuentes de voltajes y corrientes.
 
 # ¿Cómo funciona el simulador?
 
-Los jugadores iniciarán con 0 puntos, cada cierto tiempo se activara un evento de "challenge", en ese momento los jugadores se les asigna un árbol el cual tienen que construir con sus nodos respectivos, cada árbol consta de 5 nodos. 
-
-Los nodos de los árboles caen durante el "challenge" en un tiempo aleatorio. Si un jugador toma los nodos de otro árbol, este pierde el progreso que tiene hasta ahora. El  "challenge" termina cuando un jugador complete su árbol.
-
-Con el fin derrotar a otros jugadores estos pueden, empujarlo para que caigan de la plataforma y sean el único en la plataforma y ganen el juego debido a que es el último en quedar de pie.
-
-
-También existen los poderes que se encarga de darle mejoras al jugador estos son:
-* push: permite empujar al otro jugador más con fuerza
-* shield: es un escudo que repele los empujes
-* jumper: permite tener 4 saltos extra.
-
-
-***
-
+El simulador utiliza el concepto de grafo para simular los nodos de un circuito electrico. Ademas de implentar algoritmos para el ordenamiento de los nombres de los elementos
 
 
 # Aspectos técnicos del proyecto
 
-El lenguaje que se utiliza para desarrollar el proyecto es Java y Python, además se utiliza la biblioteca  por defecto de Java y de Python, además de importar las bibliotecas externas:
-
-* Jackson
-* Pygame
-
-
-
-La comunicación todos los eventos del juego, se realiza por una comunicación de Sockets de Java y Python. Los eventos los envía de son enviados desde un Servidor echo en Java. Pyhton el cliente interpreta los datos y realiza todo el despliegue gráfico del juego mediante Pygame.
+El lenguaje que se utiliza para desarrollar el proyecto es  Python, además se utilizan la biblioteca  por defecto de Python. El despligue grafico del programa se realizara con Tkinter y el codigo se programara utilizando POO.
 
 # Implantación de elementos del curso CE1103
 
@@ -41,7 +18,7 @@ Para el desarrollo del proyecto se utiliza las prácticas de programación de:
 * Programación Orientada a Objetos
 * Diagramas de Clase
 * Planificación y Modelización 
-* Patrones de Diseño
-* Estructuras de Datos Abstractas ("áborles")
+* Estructuras de Datos 
+* Algoritmos de Ordenadimiento
 
 Por último para la planificación y modelización del proyecto se realiza con AzureDevops.
